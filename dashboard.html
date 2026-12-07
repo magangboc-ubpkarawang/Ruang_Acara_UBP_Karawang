@@ -94,7 +94,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #afa5fa;outline-offset:3p
 <dialog id="confirm-dialog" class="confirm-dialog" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-description confirm-note"></dialog>
 <div id="toast" class="toast-stack" aria-label="Notifikasi"></div><div id="print-root" class="print-only"></div>
 <script>
-const API_URL='https://script.google.com/a/macros/ubpkarawang.ac.id/s/AKfycbwnqefGRAScC_mCGa7QY7bABuE2_-glnsSxogNezLp3DSAN2alV7b_GD8WG6EOTV8RvWg/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbzrIV95LXy5eEE5MCyuuC90RMCNxtZHdy8MUaIBH_NwmX5JalUIj4HKqndsiNopYqiSTw/exec';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uid=()=>crypto.randomUUID(),today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jakarta',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const fmt=(d,weekday=false)=>d?new Intl.DateTimeFormat('id-ID',{...(weekday?{weekday:'long'}:{}),day:'numeric',month:'long',year:'numeric'}).format(new Date(d+'T12:00:00')):'—';
